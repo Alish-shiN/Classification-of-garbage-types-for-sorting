@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result of recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Result</h1>
+        <div class="result-card">
+            <img src="{{ url_for('static', filename=image_path.split('static/')[-1]) }}" alt="Uploaded Image">
+            <h2>It looks like: <span class="prediction-label">{{ prediction }}</span></h2>
+            <p>Confidence: {{ confidence }}</p>
+        </div>
+        <a href="/" class="btn-back">Recognize another image</a>
+    </div>
+</body>
+</html>

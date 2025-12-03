@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+venv/
+.env/
+
+.idea/
+.vscode/
+
+*.h5
+*.pb
+*.ckpt
+*.tflite
+
+.DS_Store
